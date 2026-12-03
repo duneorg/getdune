@@ -9,4 +9,4 @@ redirects:
   /docs/extending/mdx-content/: /docs/content/mdx-content/
 
 plugins:
-  - src: jsr:@dune/plugin-admin@5.0.1
+  - src: jsr:@dune/plugin-admin@5.0.2
